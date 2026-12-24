@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>happy birthday, Ash &lt;3</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=DotGothic16&family=Gaegu:wght@400;700&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gimmicks.css">
+</head>
+<body>
+<div class="lace top"></div><div class="lace bottom"></div>
+<div id="sky" aria-hidden="true"></div>
+<div id="stickers"></div>
+
+<header class="hero">
+  <div class="crest"><img class="wing" src="assets/deco/wing.svg" alt=""><img class="wing r" src="assets/deco/wing.svg" alt="">
+    <div class="lacebox" data-slot="hero"></div><img class="topbow" src="assets/deco/bow.svg" alt=""></div>
+  <div class="card"><b>Ash &lt;3</b><p>! HAPPY BIRTHDAY !<br>Role : birthday star<br>LVL : +1<br>Status : adored by sparkles</p>
+    <div class="mascot" data-slot="bear"></div></div>
+</header>
+<aside class="left">
+  <div class="win"><div class="bar"><span>♡</span><span>_ □ ×</span></div>
+    <h3>Everlasting watchtower</h3><p><em>Weekdays :</em><br>cake o’clock<br><em>Weekends :</em><br>presents + snacks<br><em>Birthday :</em><br>all day all night</p><img class="corner" src="assets/deco/bow.svg" alt=""></div>
+</aside>
+<aside class="right">
+  <div class="frames"><div class="berryframe" data-slot="frame1"></div><div class="berryframe" data-slot="frame2"></div></div>
+  <div class="console"><i class="dpad"></i><div data-slot="console"></div><i class="keys"></i></div>
+  <div class="saw" data-slot="chainsaw"></div>
+</aside>
+<main id="book" class="closed">
+  <button id="cover">
+    <img class="bow" src="assets/deco/bow.svg" alt="">
+    <span class="title">Ashi’s<br>little diary</span>
+    <span class="hint">♡ tap to open ♡</span>
+  </button>
+  <div id="paper"><div id="page"></div></div>
+</main>
+
+<h2 class="notes">PERSONAL NOTES!</h2>
+<section class="shelf"><h3>Birthday guests</h3><div class="cards"><button class="flip tilt"><span class="inner"><span class="face" data-slot="friend1"></span><span class="face back"></span></span></button><button class="flip tilt"><span class="inner"><span class="face" data-slot="friend2"></span><span class="face back"></span></span></button><button class="flip tilt"><span class="inner"><span class="face" data-slot="friend3"></span><span class="face back"></span></span></button></div></section>
+<button class="gift" aria-label="Open the present"><span class="secret"></span><span class="cube"><i></i><i></i><i></i><i></i><i class="lid"></i></span></button>
+<nav id="nav" hidden>
+  <button id="back">◀ back</button>
+  <span id="count"></span>
+  <button id="next">next ▶</button>
+</nav>
+<button id="music" hidden>♫ play</button>
+
+<dialog id="viewer">
+  <div class="bar"><span id="vname">memory</span><button id="close" aria-label="Close">×</button></div>
+  <img id="full" alt="Full screenshot">
+</dialog>
+<audio id="song" src="song.mp3" loop preload="metadata"></audio>
+<script src="script.js"></script>
+<script src="gimmicks.js"></script>
+</body>
+</html>

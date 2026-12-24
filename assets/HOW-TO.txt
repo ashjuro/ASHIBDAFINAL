@@ -1,0 +1,9 @@
+Save pictures here with these names (.png or .jpg, lowercase):
+hero        character art in the winged lace frame (square)
+bear        mascot/plush, transparent PNG
+frame1      small photo, tall
+frame2      small photo, tall
+console     picture on the handheld screen (wide)
+chainsaw    any extra cut-out, transparent PNG
+background  large room or pattern photo
+friend1, friend2, friend3   the three new guest cards (tall)

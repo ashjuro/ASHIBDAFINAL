@@ -1,0 +1,1 @@
+Put your screenshots here, named 1.png, 2.jpg, 3.png ... (lowercase). Change PHOTO_COUNT in script.js to match how many you have.

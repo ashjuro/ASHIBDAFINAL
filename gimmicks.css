@@ -1,0 +1,22 @@
+.toy{text-align:center;width:min(92vw,420px);z-index:3}
+.toy h3{font:700 1.5rem Fredoka,sans-serif;color:var(--rasp)}
+.ringbox{grid-area:ring}.gacha{grid-area:gacha;display:grid;justify-items:center;gap:8px}.gem{grid-area:gem}
+.stage{height:240px;perspective:900px;display:grid;place-items:center;cursor:grab;touch-action:pan-y;user-select:none}
+.ring{position:relative;width:110px;height:170px;transform-style:preserve-3d}
+.item{position:absolute;inset:0;display:grid;place-items:center;background:var(--lav);border:6px solid #fff;border-bottom-width:22px;box-shadow:0 0 14px #d96b9888}
+.item img{width:100%;height:100%;object-fit:cover}
+.globe{position:relative;width:180px;height:180px;border-radius:50%;border:6px solid #fff;overflow:hidden;background:radial-gradient(circle at 30% 25%,#fff,#ffe3edaa 40%,#e99bb9);box-shadow:0 0 0 3px var(--rasp),inset -12px -14px 24px #d96b9888}
+.globe i{position:absolute;width:30px;height:30px;border-radius:50%;background:linear-gradient(var(--c) 50%,#fff 50%);box-shadow:inset -4px -4px 6px #7a2a4a44}
+.shake i{animation:wiggle .2s infinite,hop .3s infinite alternate}
+.crank{background:var(--candy);border:4px solid #fff;border-radius:30px;padding:6px 26px;box-shadow:0 6px 0 var(--rasp)}
+.crank:active{translate:0 4px;box-shadow:0 2px 0 var(--rasp)}
+.slip{min-height:2.6em;padding:6px 16px;opacity:0}
+.slip.show{opacity:1;background:#fff;border:3px dashed var(--rasp);animation:unfold .6s}
+.heart3d{position:relative;width:140px;height:125px;margin:20px;border:0;background:none;transform-style:preserve-3d;animation:turn 5s linear infinite}
+.heart3d img{position:absolute;inset:0;width:100%;height:100%}
+@keyframes hop{to{translate:0 -24px}}
+@keyframes unfold{from{transform:perspective(400px) rotateX(-90deg)}}
+@keyframes turn{from{transform:perspective(600px) rotateY(0)}to{transform:perspective(600px) rotateY(360deg)}}
+body:not(.reading){grid-template-areas:"hero hero hero" "left book right" "left notes right" "left nav right" "left shelf right" "left gift right" "left ring right" "left gacha right" "left gem right"}
+body.reading .toy{display:none}
+@media (max-width:900px){body:not(.reading){grid-template-areas:"hero" "book" "nav" "shelf" "gift" "ring" "gacha" "gem" "notes" "left" "right"}}
